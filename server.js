@@ -58,6 +58,9 @@ app.get('/clientes', (req, res) => {
 
 });
 
-app.listen(PORT, () => {
-    console.log(`Servidor funcionando en http://localhost:${PORT}`);
+// app.listen(PORT, () => {
+//     console.log(`Servidor funcionando en http://localhost:${PORT}`);
+// });
+app.listen(3000, '0.0.0.0', () => {
+    console.log('Servidor funcionando en puerto 3000');
 });
